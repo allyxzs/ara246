@@ -1,0 +1,26 @@
+{
+  "nome": "Carta da Varanda",
+  "referencia": "2026-12-16",
+  "cadencia_dias": 7,
+  "edicoes": [
+    {"numero": 41, "titulo": "O quintal em novembro", "data": "2026-11-04",
+     "assinantes": 812, "aberturas": 421, "cliques": 96, "cancelamentos": 3,
+     "secoes": [{"nome": "Carta", "palavras": 420}, {"nome": "Achados", "palavras": 180},
+                {"nome": "Uma pergunta", "palavras": 60}]},
+    {"numero": 42, "titulo": "Receitas de chuva", "data": "2026-11-11",
+     "assinantes": 845, "aberturas": 463, "cliques": 121, "cancelamentos": 2,
+     "secoes": [{"nome": "Carta", "palavras": 390}, {"nome": "Achados", "palavras": 210},
+                {"nome": "Uma pergunta", "palavras": 55}]},
+    {"numero": 43, "titulo": "Carta atrasada, café forte", "data": "2026-11-22",
+     "assinantes": 851, "aberturas": 357, "cliques": 71, "cancelamentos": 6,
+     "secoes": [{"nome": "Carta", "palavras": 510}, {"nome": "Achados", "palavras": 140}]},
+    {"numero": 44, "titulo": "O que aprendi com as plantas", "data": "2026-11-29",
+     "assinantes": 889, "aberturas": 516, "cliques": 148, "cancelamentos": 2,
+     "secoes": [{"nome": "Carta", "palavras": 405}, {"nome": "Achados", "palavras": 195},
+                {"nome": "Uma pergunta", "palavras": 70}]},
+    {"numero": 45, "titulo": "Dezembro sem pressa", "data": "2026-12-06",
+     "assinantes": 924, "aberturas": 545, "cliques": 163, "cancelamentos": 1,
+     "secoes": [{"nome": "Carta", "palavras": 430}, {"nome": "Achados", "palavras": 205},
+                {"nome": "Uma pergunta", "palavras": 65}]}
+  ]
+}
