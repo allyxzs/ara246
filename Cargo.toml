@@ -1,0 +1,18 @@
+[package]
+name = "ara246"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 246 Newsletters Pessoais — cartas regulares para uma audiência fiel, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara246"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara246"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
